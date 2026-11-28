@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @laqgin
-- 👀 I’m interested in sex
-- 🌱 I’m currently learning C++
-- 💞️ I’m looking to collaborate on C++ and python 
-- 📫 How to reach me laqgin#1010 on discord 
+## Hi, I'm laqgin 👋
 
-<!---
-laqgin/laqgin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I make mods for **Dragon Ball: Sparking! ZERO**.
+
+- 🛠️ **Battle Rules**: an in-game menu that changes how battles work, including CPU AI, damage, Ki, transformations, training tools and more. [Get it on GameBanana](https://gamebanana.com/mods/723962)
+- 🔍 Reverse engineering game code in IDA Pro and hooking it from C++
+- 🌱 Learning C++, and writing Python tools for my mods
+- 💞️ Open to collaborating on C++, Python and DBSZ modding
+- 📫 Discord: **laqgin**
